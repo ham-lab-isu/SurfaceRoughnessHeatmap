@@ -16,7 +16,7 @@ python3 -m pip download --no-deps --only-binary=:all: svr-roughness -d tmp_wheel
 if [ -z "$(ls tmp_wheel/*.whl 2>/dev/null)" ]; then
   echo "--> Fetching and building from source repository..."
   rm -rf tmp_svr
-  git clone --depth 1 https://github.com/SullivanHart/svr-roughness.git tmp_svr
+  git clone --depth 1 https://github.com/ham-lab-isu/svr-roughness.git tmp_svr
   python3 -m pip install --upgrade build setuptools setuptools-scm
   python3 -m build --wheel --outdir tmp_wheel/ tmp_svr/
   rm -rf tmp_svr
